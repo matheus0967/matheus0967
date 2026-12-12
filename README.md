@@ -16,24 +16,9 @@
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-
 I'm a Brazilian student pursuing an undergraduate degree in **Artificial Intelligence at FIAP** and a technical degree in **Systems Development at ETEC**, both expected in 2028.
 
 I enjoy building software, exploring intelligent agents and applying AI to real-world problems. My interests include **AI engineering, automation, robotics and IoT**.
-
-Currently, I'm learning **automation with n8n**, machine learning and agent architecture, while improving my **English (B1/B2)**.
-
-My goal is simple: write clean code, build useful software and keep learning by building real projects.
-
-    </td>
-    <td width="38%" align="center" valign="top">
-      <img src="assets/about-bw.svg" alt="Black and white robot illustration" width="280"/>
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -73,19 +58,6 @@ My goal is simple: write clean code, build useful software and keep learning by 
 <p align="center">
   AI Fundamentals · LLMs · Prompt Engineering · Intelligent Agents · Robotics · IoT · Cloud Fundamentals
 </p>
-
----
-
-## Featured Projects
-
-<div align="center">
-  <a href="https://github.com/matheus0967/Arduino_C_buzzer_LedRgb_melody">
-    <img src="assets/project-arduino-bw.svg" alt="Arduino Melody project" width="49%"/>
-  </a>
-  <a href="https://github.com/matheus0967/Portifolio">
-    <img src="assets/project-portfolio-bw.svg" alt="Portfolio project" width="49%"/>
-  </a>
-</div>
 
 ---
 
