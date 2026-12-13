@@ -76,6 +76,14 @@ My goal is simple: write clean code, build useful software and keep learning by 
   <strong>ETEC</strong> — Systems Development | Expected 2028
 </p>
 
+<h2 align="center">⌘ Commit Activity</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheus0967/matheus0967/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheus0967/matheus0967/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/matheus0967/matheus0967/output/pacman-contribution-graph-dark.svg">
+</picture>
+
 <h2 align="center">⌘ Philosophy</h2>
 
 <p align="center">
