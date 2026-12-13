@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/top-art-bw.svg" alt="Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/bbcf341684de414fbc8232c5090fd907f2ea97dd/assets/ascihand-removebg-preview.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Hi 👋, I'm Matheus</h1>
@@ -16,7 +16,7 @@ Building software and exploring intelligent agents and automation.
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" src="./assets/about-bw.svg" width="280" alt="Developer Illustration"/>
+<img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/bbcf341684de414fbc8232c5090fd907f2ea97dd/assets/astro-removebg-preview.png" width="280" alt="Developer Illustration"/>
 
 **Matheus Garcia**, here — a Brazilian student pursuing an undergraduate degree in **Artificial Intelligence at FIAP** and a technical degree in **Systems Development at ETEC**, both expected in 2028.
 
