@@ -28,6 +28,42 @@ My goal is simple: write clean code, build useful software and keep learning by 
 
 <br clear="right"/>
 
+<h2 align="center">⭐ Featured Projects</h2>
+
+<h3 align="center"><a href="https://github.com/matheus0967/macse">MACSE — Multi-Agent Collaborative Software Engineering</a></h3>
+
+<p align="center">
+  <strong>8 specialized AI agents that plan, design, develop, review, test, debate and judge software changes</strong><br/>
+  — with structured communication, a full audit trail, and a human merge gate.
+</p>
+
+<p align="center">
+  Project Manager · Software Architect · Developer · Code Reviewer<br/>
+  Test Engineer · Positive Advocate · Negative Advocate · Judge
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/AI%20Agents-000000?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents"/>
+  <img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge&logoColor=white" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/Git%20%2F%20PRs-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git and Pull Requests"/>
+</p>
+
+<p align="center">
+  All 6 phases complete (v1.0.0) · Zero dependencies — Python standard library only<br/>
+  Runs offline with a mock provider, or with any OpenAI-compatible API (Groq, OpenAI, Ollama).<br/>
+  In its first real-model run, the Judge refused to rubber-stamp the agents' own work: <code>NEEDS_REVISION</code>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/matheus0967/macse"><strong>→ Explore MACSE</strong></a>
+</p>
+
+<p align="center">
+  <em>Currently building: an AI customer support agent and a WhatsApp AI agent with n8n.<br/>
+  Follow me to see them published here.</em>
+</p>
+
 <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
