@@ -1,82 +1,83 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/top-art-bw.svg" alt="Banner" width="100%">
+</p>
 
-  <img src="assets/banner-bw.svg" alt="Matheus Garcia — Artificial Intelligence and Software Development Student" width="100%"/>
+<h1 align="center">Hi 👋, I'm Matheus</h1>
 
-  <h2>Hi, I'm Matheus</h2>
+<h3 align="center">Artificial Intelligence &amp; Software Development Student</h3>
 
-  <p><strong>Artificial Intelligence &amp; Software Development Student</strong></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&height=60&lines=%3E+Build.+Learn.+Automate.;%3E+AI+Agents;%3E+Automation+with+n8n;%3E+Clean+Code%2C+Real+Projects" alt="Typing SVG" />
+</p>
 
-  <p><code>Build. Learn. Automate.</code></p>
+<p align="center">
+Building software and exploring intelligent agents and automation.
+</p>
 
-  <p>Building software and exploring intelligent agents and automation.</p>
+<h2 align="center">🚀 About Me</h2>
 
-</div>
+<img align="right" src="./assets/about-bw.svg" width="280" alt="Developer Illustration"/>
 
----
+**Matheus Garcia**, here — a Brazilian student pursuing an undergraduate degree in **Artificial Intelligence at FIAP** and a technical degree in **Systems Development at ETEC**, both expected in 2028.
 
-## About Me
+I enjoy building software, exploring intelligent agents and applying AI to real-world problems.
 
-I'm a Brazilian student pursuing an undergraduate degree in **Artificial Intelligence at FIAP** and a technical degree in **Systems Development at ETEC**, both expected in 2028.
+Currently, I'm learning **automation with n8n**, machine learning and agent architecture, while improving my **English (B1/B2)**.
 
-I enjoy building software, exploring intelligent agents and applying AI to real-world problems. My interests include **AI engineering, automation, robotics and IoT**.
+My goal is simple: write clean code, build useful software and keep learning by building real projects.
 
----
+<br clear="right"/>
 
-## Connect
+<h2 align="center">🤝 Connect</h2>
 
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/matheus-garcia-alves-08b553405/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+<p align="center">
   <a href="https://github.com/matheus0967">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="45" alt="GitHub" />
   </a>
-  <a href="https://github.com/matheus0967?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-000000?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/matheus-garcia-alves-08b553405/">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="45" alt="LinkedIn" />
   </a>
+</p>
 
-</div>
+<h2 align="center">💻 Tech Stack</h2>
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,mysql,git,github,vscode,html,arduino&theme=dark" alt="Tech stack" />
+</p>
 
-## Tech Stack
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+<p align="center">
   <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-
-</div>
+</p>
 
 <p align="center">
   AI Fundamentals · LLMs · Prompt Engineering · Intelligent Agents · Robotics · IoT · Cloud Fundamentals
 </p>
 
----
-
-## GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matheus0967&theme=github_dark" alt="Most Used Languages"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matheus0967&theme=github_dark" alt="GitHub Statistics"/>
+
+<img src="https://streak-stats.demolab.com?user=matheus0967&background=000000&border=262626&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A3A3A3&dates=A3A3A3&hide_border=false&border_radius=5" height="150" alt="GitHub streak stats"/>
+
 </div>
 
-## Activity Graph
+<h2 align="center">📈 Activity Graph</h2>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matheus0967&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Matheus Garcia's contribution graph" width="100%"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matheus0967&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
+</p>
 
----
+<h2 align="center">🎓 Education</h2>
 
-## Education
+<p align="center">
+  <strong>FIAP</strong> — Artificial Intelligence | Expected 2028
+  <br/>
+  <strong>ETEC</strong> — Systems Development | Expected 2028
+</p>
 
-- **FIAP** — Artificial Intelligence | Expected 2028
-- **ETEC** — Systems Development | Expected 2028
+<h2 align="center">⌘ Philosophy</h2>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer Quote"/>
+</p>
