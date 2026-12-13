@@ -22,7 +22,7 @@ Building software and exploring intelligent agents and automation.
 
 I enjoy building software, exploring intelligent agents and applying AI to real-world problems.
 
-Currently, I'm learning **automation with n8n**, machine learning and agent architecture, while improving my **English (B1/B2)**.
+Currently, I'm learning **automation with n8n**, machine learning and agent architecture, while improving my **English (B2)**.
 
 My goal is simple: write clean code, build useful software and keep learning by building real projects.
 
