@@ -101,7 +101,7 @@ My goal is simple: write clean code, build useful software and keep learning by 
 <h2 align="center">📈 Activity Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matheus0967&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
+  <img src="https://ghchart.rshah.org/ffffff/matheus0967" alt="Activity Graph" width="100%"/>
 </p>
 
 <h2 align="center">🎓 Education</h2>
