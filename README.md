@@ -16,7 +16,7 @@ Building software and exploring intelligent agents and automation.
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/bbcf341684de414fbc8232c5090fd907f2ea97dd/assets/astro-removebg-preview.png" width="280" alt="Developer Illustration"/>
+<img align="right" src="assets/dark-magician-of-chaos-only-hair.gif" width="320" alt="Dark Magician of Chaos"/>
 
 **Matheus Garcia**, here — a Brazilian student pursuing an undergraduate degree in **Artificial Intelligence at FIAP** and a technical degree in **Systems Development at ETEC**, both expected in 2028.
 
