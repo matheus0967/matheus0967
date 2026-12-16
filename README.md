@@ -98,12 +98,6 @@ My goal is simple: write clean code, build useful software and keep learning by 
 
 </div>
 
-<h2 align="center">📈 Activity Graph</h2>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/ffffff/matheus0967" alt="Activity Graph" width="100%"/>
-</p>
-
 <h2 align="center">🎓 Education</h2>
 
 <p align="center">
